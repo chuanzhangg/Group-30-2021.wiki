@@ -7,4 +7,3 @@
 ![4.jpg](https://i.loli.net/2021/11/14/C8vDGf135kVlwN9.jpg)
 ![5.png](https://i.loli.net/2021/11/14/w3Oayx9zE7GhvJY.png)
 ![6.jpg](https://i.loli.net/2021/11/14/zvpNErjHBnoeMmy.jpg)
-![7.jpg](https://i.loli.net/2021/11/14/RQrbdjx5i8gW39X.jpg)
