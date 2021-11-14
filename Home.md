@@ -1,11 +1,14 @@
-![c7227056bb37a64bc0eec7a790bbacd.png](https://i.loli.net/2021/11/14/fo3UkOIgbPEA92r.png)
-![99a1037e5ce5f0918185e08794ba9db.jpg](https://i.loli.net/2021/11/14/al3sH8hcenQBuTj.jpg)
-![2.jpg](https://i.loli.net/2021/11/14/SKn7RXocQNuwqp9.jpg)
-![3.jpg](https://i.loli.net/2021/11/14/9AtRWT5b1lr4zMO.jpg)
-![68508d979341dac27d3249f9f50a952.png](https://i.loli.net/2021/11/14/786DkUuYXjPdv1w.png)
-![e7a081c925051332837c9785f87df41.png](https://i.loli.net/2021/11/14/WK5jG6rs7qMCNI8.png)
-![a162d4ebf5521c8031b4cd733e7e035.png](https://i.loli.net/2021/11/14/KYgO2s6MizvN4Jr.png)
-![76ae1439f43cf391d105a940bfd9c7d.png](https://i.loli.net/2021/11/14/FyKhMP27SHzYnqf.png)
-![5.png](https://i.loli.net/2021/11/14/w3Oayx9zE7GhvJY.png)
-![6.jpg](https://i.loli.net/2021/11/14/zvpNErjHBnoeMmy.jpg)
-![892dddd2ef8e44ae3c60c01cefaa106.png](https://i.loli.net/2021/11/14/h3aYpj5R6lcIZFi.png)
+Paopao site is not only a website, it also includes an introduction to children's toy products, it can also recommend different products for different children. The brand specializes in a product called Paopao toy car.
+
+
+# Project plan
+The ideal methodology for this project type and the team was Chaos. The chaos practice allowed for our project group to constantly review previous and further assessment of new tasks as time went on. As seen in the team meeting "Review previous tasks' .lt gave flexibility for movement around each phase so that all tasks could be 100% completed. Our team has been addressing issues with one another to ensure the work is up to standard and meeting the estimated date ofcompletion.
+
+Another methodology that was utilized for the project was Kanban. It allowed for important or time-constrained tasks posted first and required completion before other tasks could be done. The Kanban methodology reduces the possibility of the bottleneck of tasks. Bottlenecks are the stalls in a project due to tasks dependencies or other hold-ups which may reduce productivity or workflow. It also assisted the project as it stops duplication of tasks by labelling tasks personal assignment. The team to identify issues in the project or software and always solve the most important issues first.
+
+# Architecture
+We used Github, Facebook messenger and Google Docs (Google sheets). We enjoyed using Github because it was easy to use and kept track of our progress plus if something went wrong we could easily roll back the document. Facebook messenger was also used ocasaonalal to update each other on the progress that was not made at shol. We used Google Docs (het) to create some of our spradsheet and then converted them to markdown in order to upload them to Github Wiki.
+
+# Requirments
+Users need the website to be fast
+ 
