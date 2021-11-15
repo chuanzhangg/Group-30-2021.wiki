@@ -2,7 +2,7 @@ Paopao site is not only a website, it also includes an introduction to children'
 
 
 # Project plan
-The ideal methodology for this project type and the team was Chaos. The chaos practice allowed for our project group to constantly review previous and further assessment of new tasks as time went on. As seen in the team meeting "Review previous tasks' .lt gave flexibility for movement around each phase so that all tasks could be 100% completed. Our team has been addressing issues with one another to ensure the work is up to standard and meeting the estimated date ofcompletion.
+[Gant chart](https://ufile.io/62owvlt0)The ideal methodology for this project type and the team was Chaos. The chaos practice allowed for our project group to constantly review previous and further assessment of new tasks as time went on. As seen in the team meeting "Review previous tasks' .lt gave flexibility for movement around each phase so that all tasks could be 100% completed. Our team has been addressing issues with one another to ensure the work is up to standard and meeting the estimated date ofcompletion.
 
 Another methodology that was utilized for the project was Kanban. It allowed for important or time-constrained tasks posted first and required completion before other tasks could be done. The Kanban methodology reduces the possibility of the bottleneck of tasks. Bottlenecks are the stalls in a project due to tasks dependencies or other hold-ups which may reduce productivity or workflow. It also assisted the project as it stops duplication of tasks by labelling tasks personal assignment. The team to identify issues in the project or software and always solve the most important issues first.
 
